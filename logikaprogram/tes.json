@@ -1,0 +1,96 @@
+{
+"menu" :[
+{
+    "Kategori" : "Appetizer",
+    "nama_menu" : "Gyoza",
+    "hargalama" : "42000",
+    "hargabaru" : "32000"
+    },
+{
+    "Kategori" : "Appetizer",
+    "nama_menu" : "Onigiri",
+    "hargalama" : "35000",
+    "hargabaru" : "25000"
+
+    },
+{
+    "Kategori" : "Appetizer",
+    "nama_menu" : "Karage",
+    "hargalama" : "52000",
+    "hargabaru" : "35000"
+    },
+{
+    "Kategori" : "Appetizer",
+    "nama_menu" : "Miso Soup",
+    "hargalama" : "34000",
+    "hargabaru" : "21000"
+
+    },
+{
+    "Kategori" : "Appetizer",
+    "nama_menu" : "Yakitori",
+    "hargalama" : "42000",
+    "hargabaru" : "32000"
+    },
+{
+    "Kategori" : "Appetizer",
+    "nama_menu" : "Tempura",
+    "hargalama" : "43000",
+    "hargabaru" : "24000"
+    },
+
+{
+    "Kategori" : "Main Course",
+    "nama_menu" : "Donburi",
+    "hargalama" : "52000",
+    "hargabaru" : "34000"
+    },
+{
+    "Kategori" : "Main Course",
+    "nama_menu" : "Spicy Udon",
+    "hargalama" : "62000",
+    "hargabaru" : "40000"
+    },
+{
+    "Kategori" : "Main Course",
+    "nama_menu" : "Creamy Salted Egg Ramen",
+    "hargalama" : "52000",
+    "hargabaru" : "30000"
+    },
+{
+    "Kategori" : "Main Course",
+    "nama_menu" : "Omurice",
+    "hargalama" : "32000",
+    "hargabaru" : "20000"
+    },
+{
+    "Kategori" : "Drinks",
+    "nama_menu" : "Yuzu",
+    "hargalama" : "28000",
+    "hargabaru" : "15000"
+    },
+{
+    "Kategori" : "Drinks",
+    "nama_menu" : "Ocha",
+    "hargalama" : "17000",
+    "hargabaru" : "Free"
+    },
+{
+    "Kategori" : "Drinks",
+    "nama_menu" : "Lemon Tea",
+    "hargalama" : "25000",
+    "hargabaru" : "13000"
+    },
+{
+    "Kategori" : "Drinks",
+    "nama_menu" : "Mineral Water",
+    "hargalama" : "15000",
+    "hargabaru" : "Free"
+    }
+
+
+
+
+]
+
+}
